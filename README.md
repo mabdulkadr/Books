@@ -1,383 +1,322 @@
 <div align="center">
 
-# 📚 Technical IT & Infrastructure Library
+# 📚 Books
 
-**A bilingual, production-ready technical documentation library**
+**A personal IT library — 175 books and references on cloud, networking, systems, security, and more.**
 
-149 organized documents across Cloud, Networking, Systems, DevOps, Governance, Cybersecurity, AI, and Data Analytics — in Arabic and English.
-
-[![Mode](https://img.shields.io/badge/Mode-Docs-334155?style=for-the-badge)](#-overview)
-[![Format](https://img.shields.io/badge/Format-PDF%20%7C%20DOCX%20%7C%20XLSX-10B981?style=for-the-badge)](#-overview)
-[![Languages](https://img.shields.io/badge/Languages-Arabic%20%7C%20English-5391FE?style=for-the-badge)](#-overview)
-[![Documents](https://img.shields.io/badge/Documents-149%20Files-0F172A?style=for-the-badge)](#-project-structure)
-[![Platform](https://img.shields.io/badge/Platform-Cross--Platform-0F172A?style=for-the-badge)](#%EF%B8%8F-requirements)
-[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](#-license)
-[![Version](https://img.shields.io/badge/Version-1.0.0-334155?style=for-the-badge)](#-overview)
-
-[Overview](#-overview) • [Structure](#-project-structure) • [Catalog](#%EF%B8%8F-complete-document-catalog) • [Getting Started](#-getting-started) • [License](#-license)
+[![Files](https://img.shields.io/badge/Files-175-blue?style=flat-square)](#-index)
+[![Format](https://img.shields.io/badge/Format-PDF%20%7C%20DOCX-lightgrey?style=flat-square)](#-index)
+[![CI](https://github.com/mabdulkadr/Books/actions/workflows/ci.yml/badge.svg)](https://github.com/mabdulkadr/Books/actions)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 </div>
 
 ---
 
-# 📖 Overview
+## 📋 Overview
 
-This library holds 149 technical documents in Arabic and English. It covers cloud computing, networking, systems administration, DevOps, cybersecurity, governance, AI, and data analytics.
+This repository is a personal reference library of IT books and documents, organised into nine topic folders. It holds 175 files (166 PDF and 5 DOCX, plus the repository files). Browse the index below, or open a folder to read a book in the browser.
 
-The folders are organized so you can find a guide by topic, follow a certification path, or look up a specific procedure. Files use consistent `Snake_Case` names, and the documents are plain PDF, DOCX, and XLSX files that open in a viewer on any platform.
-
----
-
-# ✨ Core Features
-
-* 149 documents across nine technology categories
-* Arabic and English versions for IT and infrastructure work
-* Portable PDF, DOCX, and XLSX files you can read offline
+The library supports the author's own study and the Arabic-first IT education content on [momar.tech](https://www.momar.tech/p/books-and-references-tool.html).
 
 ---
 
-# ⚙️ Requirements
+## ✨ Features
 
-* Nothing to install. Open each file with a matching viewer
-* Windows for editing and review. Any modern platform can read the exported files
-
----
-
-# 📂 Project Structure
-
-```text
-Books/
-├── 01_Cloud/                         (2 files)
-│   ├── AWS/                          (6 files)
-│   └── Microsoft/                    (8 files)
-├── 02_Networking/
-│   ├── Cisco/                        (14 files)
-│   └── Fundamentals/                 (9 files)
-├── 03_Systems/                       (4 files)
-│   ├── Linux/                        (5 files)
-│   ├── Microsoft/                    (23 files)
-│   └── VMware/                       (2 files)
-├── 04_DevOps_Automation/             (8 files)
-├── 05_Governance_Management/
-│   ├── ITIL/                         (7 files)
-│   └── Project_Management/           (17 files)
-├── 06_Career_Development/
-│   └── Interviews_SoftSkills/        (7 files)
-├── 07_CyberSecurity_Audit/           (11 files)
-│   ├── EC_Council/                   (9 files)
-│   ├── Fortinet/                     (2 files)
-│   ├── ISO/                          (3 files)
-│   ├── Microsoft/                    (2 files)
-│   └── Palo_Alto/                    (1 file)
-├── 08_Artificial_Intelligence/       (3 files)
-└── 09_Data_Analytics/                (2 files)
-    └── Microsoft/                    (3 files)
-```
+* Nine topic folders: cloud, networking, systems, DevOps and automation, governance and management, career development, cybersecurity and audit, artificial intelligence, and data analytics
+* Every file is listed in the index below with a direct link
+* Files open in the browser — no download tools needed
 
 ---
 
-# 🗂️ Complete Document Catalog
+## ⚙️ Requirements
 
-## 📁 01_Cloud
-
-| File | Description |
-|---|---|
-| `Cloud_Computing_Overview.pdf` | Cloud Computing Fundamentals |
-| `The_Way_To_Cloud.pdf` | Comprehensive Cloud Adoption Guide |
-
-### AWS
-| File | Description |
-|---|---|
-| `AWS_Solutions_Architect_Associate.pdf` | AWS Certified Solutions Architect Associate Study Guide |
-| `AWS_Cheat_Sheet.pdf` | Quick Reference Cheat Sheet |
-| `AWS_CLF_QA.pdf` | Cloud Practitioner Q&A |
-| `AWS_Cloud_Practitioner_Cheat_Sheet.pdf` | Cloud Practitioner Exam Cheat Sheet |
-| `AWS_SAP_QA.pdf` | Solutions Architect Professional Q&A |
-| `AWS_Solution_Architect_دليل_مهندس_الحلول.pdf` | AWS Solution Architect — Arabic Guide |
-
-### Microsoft
-| File | Description |
-|---|---|
-| `Azure_Arc_Quick_Guide.pdf` | Azure Arc Administration Quick Reference |
-| `Azure_Fundamentals_AZ900.pdf` | AZ-900 Fundamentals — by Moamen Rady |
-| `Azure_Interview_QA.pdf` | Azure Interview Questions & Answers |
-| `Azure_AZ104_Admin_Exam_Guide.pdf` | AZ-104 Microsoft Azure Administrator Exam |
-| `Azure_AZ104_Guide.pdf` | AZ-104 Guide |
-| `Hybrid_Identity_Guide.pdf` | Hybrid Identity Implementation Guide |
-| `Intune_Implementation_Guide.pdf` | Microsoft Intune Implementation Guide |
-| `Microsoft365_Exchange_Online_Admin.pdf` | Microsoft 365 Exchange Online Administration |
+* A web browser to read files online, or any PDF reader after downloading
+* Some files are large (over 50 MB); a stable connection helps on slow networks
 
 ---
 
-## 📁 02_Networking
+## 🚀 Installation
 
-### Cisco
-| File | Description |
-|---|---|
-| `CCNA_200_120_Handwritten_Notes.pdf` | CCNA 200-120 Handwritten Notes — Eng. Yaser Ali |
-| `CCNA_Arabic_Part1.pdf` | CCNA Arabic Study Guide Part 1 |
-| `CCNA_Arabic_Part2.pdf` | CCNA Arabic Study Guide Part 2 |
-| `CCNA_Summary_Colorized_ملخص_CCNA_ملون.pdf` | CCNA Colorized Summary |
-| `CCNA_Interview_Questions.pdf` | CCNA Interview Preparation |
-| `CCNA_RS_200_120_Elzanouny.pdf` | CCNA R&S 200-120 — Eng. Yasser Elzanouny |
-| `CCNA_RS_200_125_Arabic.pdf` | CCNA R&S 200-125 Arabic |
-| `CCNA_Curriculum_شرح_منهج_سيسكو.pdf` | CCNA Cisco Curriculum Explanation |
-| `Cisco_ISE_Guide_شرح_Cisco_ISE.pdf` | Cisco ISE Identity Services Engine |
-| `MPLS_Part1.pdf` | MPLS Technology Part 1 |
-| `MPLS_Technology_تقنية_MPLS.pdf` | MPLS Technology — Arabic |
-| `Routing_Protocols_Papers.pdf` | Routing Protocols Reference Papers |
-| `Switching_Papers.pdf` | Switching Reference Papers |
-| `WAN_Technology.pdf` | WAN Technology Guide |
+No installation. To keep a local copy:
 
-### Fundamentals
-| File | Description |
-|---|---|
-| `Networking_Fundamentals_Vol1_البداية_والنهاية_في_صنعة_الشبكات.pdf` | Networking Fundamentals Vol. 1 |
-| `Networking_Fundamentals_Vol2_البداية_والنهاية_في_صنعة_الشبكات.pdf` | Networking Fundamentals Vol. 2 |
-| `Networking_Fundamentals_Vol3_البداية_والنهاية_في_صنعة_الشبكات.pdf` | Networking Fundamentals Vol. 3 |
-| `CTSE_منهج_مهندس_صيانة_اجهزة_الكمبيوتر_المعتمد.pdf` | CTSE Certification Study Guide |
-| `Network_Project_Proposal_مقترح_مشروع_انشاء_الشبكة_الداخلية.pdf` | Internal Network Establishment Project Proposal |
-| `Network_Fundamentals.pdf` | Network Fundamentals |
-| `Wired_Wireless_Networks_الشبكات_السلكية_واللاسلكية.pdf` | Wired & Wireless Networks |
-| `CNE_منهج_مهندس_الشبكات_المعتمد.pdf` | CNE Study Guide |
-| `ACTSP_منهج_شهادة_خبير_الدعم_الفني.pdf` | ACTSP Final Study Guide |
-
----
-
-## 📁 03_Systems
-
-| File | Description |
-|---|---|
-| `Datacenter_Fundamentals.pdf` | Datacenter Fundamentals |
-| `Laptop_Selection_Guide_الدليل_الشامل_لاختيار_اللاب_توب.pdf` | Comprehensive Laptop Selection Guide |
-| `Odoo_System_Introduction_مقدمة_في_نظام_أودو.pdf` | Introduction to Odoo ERP System |
-| `Storage_Explanation_شرح_Storage.pdf` | Storage Technology Explanation |
-
-### Linux
-| File | Description |
-|---|---|
-| `Linux_Admin_Guide.pdf` | Linux Administration Guide |
-| `Linux_Admin_Guide_Vol2.pdf` | Linux Administration Guide Vol. 2 — Mahara Tech |
-| `Shell_Scripting_Guide.pdf` | Shell Scripting Guide |
-| `Ubuntu_Simply_أبونتو_ببساطة.pdf` | Ubuntu Simply — Arabic |
-| `Linux_Networking_Commands.pdf` | Linux Networking Commands Reference |
-
-### Microsoft
-| File | Description |
-|---|---|
-| `Windows10_Admin_Setup_إدارة_وإعداد_وتثبيت_ويندوز_10.pdf` | Windows 10 Administration & Setup |
-| `AD_Practical_Guide_تطبيقات_Active_Directory.pdf` | Active Directory Practical Guide |
-| `Windows_Server_2008_Diving_غواص_في_بحر_2008.pdf` | Deep Dive into Windows Server 2008 |
-| `MCITP_Win7_Server_Vol1.pdf` | MCITP Windows 7 & Server Vol. 1 |
-| `MCITP_Infra_Application_Vol2.pdf` | MCITP Infrastructure & Applications Vol. 2 |
-| `MCITP_Active_Directory_Vol3.pdf` | MCITP Active Directory Vol. 3 |
-| `MCSA_Study_Guide.pdf` | MCSA Study Guide |
-| `MCSA_Interview_Questions_P1.pdf` | MCSA Interview Questions Part 1 |
-| `MCSA_Interview_Questions.pdf` | MCSA Interview Questions |
-| `MCSE_Arabic_Guide.pdf` | MCSE Arabic Guide |
-| `MCSE_Networking_Course_دورة_التشبيك.pdf` | MCSE Networking Course |
-| `Exchange_2013_Admin_Part1.pdf` | Exchange Server 2013 Administration Part 1 |
-| `Exchange_2013_Admin_Part2.pdf` | Exchange Server 2013 Administration Part 2 |
-| `PowerShell_Basics_شرح_PowerShell.pdf` | PowerShell Basics — Arabic |
-| `PowerShell_Scripts_Collection.pdf` | PowerShell Scripts Collection |
-| `Domain_Password_Change_تغيير_باسورد_الدومين_على_الأجهزة.pdf` | Domain Password Change Guide |
-| `Windows_Vital_Commands_70.pdf` | 70 Vital Windows Commands |
-| `Active_Directory_Basics_تلخيص_Active_Directory_Basics.pdf` | Active Directory Basics Summary |
-| `Windows_Server_2022_QA.pdf` | Windows Server 2022 Q&A |
-| `Exchange_Fundamentals_Vol5_البداية_والنهاية.pdf` | Exchange Fundamentals Vol. 5 |
-| `PC_Problems_Solutions_30_مشكلة_وحل_خطوة_بخطوة.pdf` | 30 PC Problems & Step-by-Step Solutions |
-| `Tech_Support_Guide_دليل_الدعم_الفني.pdf` | Technical Support Guide — Key Issues & Solutions |
-| `Windows_PowerShell_Tutorial_for_Beginners.pdf` | Windows PowerShell Tutorial for Beginners |
-
-### VMware
-| File | Description |
-|---|---|
-| `VMware_vSphere_Guide.pdf` | VMware vSphere Administration Guide |
-| `VMware_vSphere5_Admin_Guide.pdf` | VMware vSphere 5 Administration Guide |
-
----
-
-## 📁 04_DevOps_Automation
-
-| File | Description |
-|---|---|
-| `Ansible_Guide_دليل_أنسبل.pdf` | Ansible Automation — Arabic Guide |
-| `Docker_Guide_شرح_Docker.pdf` | Docker Explanation — Arabic |
-| `Docker_Reference_Guide.pdf` | Docker Complete Reference Guide |
-| `Git_GitHub_Guide_بالعربي.pdf` | Git & GitHub — Arabic Guide |
-| `Jenkins_Guide_بالعربي.pdf` | Jenkins CI/CD — Arabic Guide |
-| `Kubernetes_Guide_Vol1_شرح_Kubernetes.pdf` | Kubernetes Guide Vol. 1 |
-| `Kubernetes_Guide_Vol2_شرح_Kubernetes.pdf` | Kubernetes Guide Vol. 2 |
-| `Terraform_Guide_بالعربي.pdf` | Terraform IaC — Arabic Guide |
-
----
-
-## 📁 05_Governance_Management
-
-### ITIL
-| File | Description |
-|---|---|
-| `ITIL_Foundation_Certified_7Days.pdf` | Become ITIL Foundation Certified in 7 Days |
-| `ITIL_Online_Exam_Booking_Guide.pdf` | How to Book Your ITIL Online Exam |
-| `ITIL4_Essentials_Guide.pdf` | ITIL 4 Essentials — Second Edition |
-| `ITIL4_Foundation_Guide.pdf` | ITIL 4 Foundation |
-| `ITIL4_Foundation_Exam_Practice_Questions.pdf` | ITIL 4 Foundation Exam Practice Questions |
-| `ITIL_Foundation_2011_Arabic.pdf` | ITIL Foundation 2011 — Arabic Final |
-| `ITIL_Exam_Booking_حجز_اختبار_ITIL.pdf` | ITIL Exam Booking Guide |
-
-### Project Management
-| File | Description |
-|---|---|
-| `PMP_Arabic_Summary_Vol1_ملخص_PMP.pdf` | PMP Arabic Summary Vol. 1 |
-| `PMP_Arabic_Summary_Vol2_ملخص_PMP.pdf` | PMP Arabic Summary Vol. 2 |
-| `PMP_Arabic_Summary_Vol3_ملخص_PMP.pdf` | PMP Arabic Summary Vol. 3 |
-| `PMP_Study_Guide_Vol4.pdf` | PMP Study Guide Vol. 4 |
-| `PMP_Arabic_Summary_Vol4_ملخص_PMP.pdf` | PMP Arabic Summary Vol. 4 |
-| `PMP_Summary_ملخص_PMP.pdf` | PMP Summary |
-| `PMP_Summary_Guide.pdf` | PMP Summary Guide |
-| `PMP_Exam_Scenarios_أهم_سيناريوهات_PMP.pdf` | PMP Key Exam Scenarios |
-| `PMP_Real_Project_Case_حالة_تطبيقية_لمشروع_حقيقي.pdf` | PMP Real Project Case Study |
-| `PMP_Night_Before_Review_مراجعة_ليلة_اختبار_PMP.pdf` | PMP Night-Before Exam Review |
-| `PMP_100_Scenarios_١٠٠_سناريو_عن_اختبار_PMP.pdf` | 100 PMP Exam Scenarios & Ideas |
-| `PMP_Exam_Summary_خلاصة_اختبار_إدارة_المشاريع.pdf` | PMP Exam Summary |
-| `PM_Interview_Questions_أسئلة_مدير_المشروع.pdf` | Project Manager Interview Questions |
-| `Digital_PM_Guide_إدارة_المشاريع_الرقمية.pdf` | Digital Project Management Guide |
-| `Agile_PM_Guide_دليل_إدارة_المشاريع_الرشيقة.pdf` | Step-by-Step Agile PM Guide |
-| `Agile_Terminology_Guide_مصطلحات_الأجايل.pdf` | Agile Terminology Reference |
-| `PM_Book_كتاب_إدارة_المشاريع.pdf` | Project Management Book |
-
----
-
-## 📁 06_Career_Development / Interviews_SoftSkills
-
-| File | Description |
-|---|---|
-| `CEO_Interview_100_Questions_100_سؤال_للرئيس_التنفيذي.pdf` | 100 CEO Interview Questions |
-| `Email_Writing_Phrases_عبارات_شائعة_في_كتابة_الإيميل.pdf` | Common Email Writing Phrases |
-| `Professional_Certificates_Guide_أفضل_دليل_للشهادات_المهنية.pdf` | Best Professional Certifications Guide |
-| `Professional_Email_Writing_Guide.pdf` | How to Write Professional Emails |
-| `Resume_Design_Sites_أفضل_مواقع_تصميم_السيرة_الذاتية.pdf` | Best Resume Design Sites |
-| `Technical_Interview_Questions.pdf` | Technical Interview Questions |
-| `Technical_Support_Interview_Questions.pdf` | Technical Support Interview Questions |
-
----
-
-## 📁 07_CyberSecurity_Audit
-
-| File | Description |
-|---|---|
-| `Antivirus_Security_Profile_Guide.pdf` | Antivirus Security Profile Configuration |
-| `SOC_Operations_Book_Vol1_كتاب_مركز_عمليات_الأمن.pdf` | SOC Operations Book Vol. 1 |
-| `SOC_Operations_Center_Guide.pdf` | Security Operations Center Guide |
-| `CCTV_Guide_كتاب_شرح_كاميرات_المراقبة.pdf` | CCTV Systems Explanation Book |
-| `Master_CCTV_6Hours_احترف_كاميرات_المراقبة_في_6_ساعات.pdf` | Master CCTV in 6 Hours |
-| `Reverse_Engineering_Series_سلسلة_دروس_الهندسة_العكسية.pdf` | Reverse Engineering Lesson Series |
-| `InfoSec_Book_كتاب_أمن_المعلومات.pdf` | Information Security Book |
-| `Cybercrime_InfoSec_Book_كتاب_القرصنة_وأمن_المعلومات.pdf` | Cybercrime & Information Security |
-| `InfoSec_Simplified_كتاب_أمن_المعلومات_بلغة_ميسرة.pdf` | Information Security in Simple Language |
-| `Wireless_Security_Vulnerabilities_الثغرات_الأمنية.pdf` | Wireless Network Security Vulnerabilities |
-| `PFsense_Installation_Guide_دليل_تنصيب_PFsense.pdf` | PFsense Server Installation Guide |
-
-### EC_Council
-| File | Description |
-|---|---|
-| `CEH_Module_01.pdf` — `CEH_Module_09.pdf` | Certified Ethical Hacker (CEH) Modules 1–9 |
-
-### Fortinet
-| File | Description |
-|---|---|
-| `FortiGate_Complete_Guide.pdf` | FortiGate Firewall Complete Guide — Elzanouny |
-| `VPN_Site_To_Site_FortiGate.pdf` | VPN Site-to-Site FortiGate Configuration |
-
-### ISO
-| File | Description |
-|---|---|
-| `ISO27001_Reference_Guide.pdf` | ISO 27001 Reference Guide |
-| `ISO27001_LA_Summary_ملخص_ISO27001_LA.pdf` | ISO 27001 Lead Auditor Summary |
-| `ISO27001_Implementation_Guide_ما_تحتاج_معرفته_قبل_تنفيذ_ISO27001.pdf` | ISO 27001 Pre-Implementation Guide |
-
-### Microsoft
-| File | Description |
-|---|---|
-| `TMG_2010_Guide.pdf` | Threat Management Gateway 2010 Guide |
-| `TMG_Fundamentals_Vol4_البداية_والنهاية.pdf` | TMG Fundamentals Vol. 4 |
-
-### Palo_Alto
-| File | Description |
-|---|---|
-| `Palo_Alto_Interview_Questions.pdf` | Palo Alto Interview Questions |
-
----
-
-## 📁 08_Artificial_Intelligence
-
-| File | Description |
-|---|---|
-| `AI_Tools_25_عدد_25_أداة_بالذكاء_الاصطناعي.pdf` | 25 AI Tools & Websites |
-| `Top_100_AI_Tools_أبرز_١٠٠_أداة_للذكاء_الاصطناعي.pdf` | Top 100 AI Tools |
-| `Digital_AI_Tools_أدوات_الذكاء_الاصطناعي_الرقمي.pdf` | Digital AI Tools Guide |
-
----
-
-## 📁 09_Data_Analytics
-
-| File | Description |
-|---|---|
-| `SQL_Complete_Guide_دليلك_لتعلم_SQL.pdf` | Complete SQL Learning Guide |
-| `SQL_Summary_ملخص_SQL.pdf` | SQL Summary Reference |
-
-### Microsoft
-| File | Description |
-|---|---|
-| `Power_BI_Complete_Guide_دليلك_لتعلم_Power_BI.pdf` | Complete Power BI Learning Guide |
-| `Excel_Shortcuts_Reference.pdf` | Excel Shortcuts Reference |
-| `Excel_Basic_Functions_الدالات_الأساسية_في_الاكسل.pdf` | Excel Basic Functions |
-
----
-
-# 🚀 Getting Started
-
-Clone the repository:
-
-```bash
+```powershell
 git clone https://github.com/mabdulkadr/Books.git
+cd Books
 ```
 
-Explore the documentation by navigating through the categorized folders.
+Note: the repository is about 1.4 GB. A shallow clone (`git clone --depth 1`) downloads less history.
+
+---
+
+## 💻 Usage
+
+Open a folder from the index, then click a file to read it in the browser, or download it from the file page. Use GitHub search (top of the page) to find a title across the whole library.
+
+---
+
+## 📚 Index
+
+| Folder | Files |
+|---|---|
+| [Cloud](01_Cloud/) | 26 |
+| [Networking](02_Networking/) | 25 |
+| [Systems](03_Systems/) | 37 |
+| [DevOps Automation](04_DevOps_Automation/) | 8 |
+| [Governance Management](05_Governance_Management/) | 24 |
+| [Career Development](06_Career_Development/) | 7 |
+| [CyberSecurity Audit](07_CyberSecurity_Audit/) | 29 |
+| [Artificial Intelligence](08_Artificial_Intelligence/) | 10 |
+| [Data Analytics](09_Data_Analytics/) | 5 |
+
+### Cloud (26 files)
+
+- [AWS/465 AWS questions.pdf](01_Cloud/AWS/465%20AWS%20questions.pdf)
+- [AWS/AWS 250 Interviews Questions.pdf](01_Cloud/AWS/AWS%20250%20Interviews%20Questions.pdf)
+- [AWS/AWS Certifed Solutions Architect – Associate (SAA-C03).pdf](01_Cloud/AWS/AWS%20Certifed%20Solutions%20Architect%20%E2%80%93%20Associate%20%28SAA-C03%29.pdf)
+- [AWS/AWS Cloud Engineer Interview Questions .pdf](01_Cloud/AWS/AWS%20Cloud%20Engineer%20Interview%20Questions%20.pdf)
+- [AWS/AWS Cloud Foundations.pdf](01_Cloud/AWS/AWS%20Cloud%20Foundations.pdf)
+- [AWS/AWS Practionerpdf · version 1_260526_192616.pdf](01_Cloud/AWS/AWS%20Practionerpdf%20%C2%B7%20version%201_260526_192616.pdf)
+- [AWS/AWS Projects.pdf](01_Cloud/AWS/AWS%20Projects.pdf)
+- [AWS/AWS_CLF_QA.pdf](01_Cloud/AWS/AWS_CLF_QA.pdf)
+- [AWS/AWS_Cheat_Sheet.pdf](01_Cloud/AWS/AWS_Cheat_Sheet.pdf)
+- [AWS/AWS_Cloud_Practitioner_Cheat_Sheet.pdf](01_Cloud/AWS/AWS_Cloud_Practitioner_Cheat_Sheet.pdf)
+- [AWS/AWS_SAP_QA.pdf](01_Cloud/AWS/AWS_SAP_QA.pdf)
+- [AWS/AWS_Solution_Architect_دليل_مهندس_الحلول.pdf](01_Cloud/AWS/AWS_Solution_Architect_%D8%AF%D9%84%D9%8A%D9%84_%D9%85%D9%87%D9%86%D8%AF%D8%B3_%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84.pdf)
+- [AWS/AWS_Solutions_Architect_Associate.pdf](01_Cloud/AWS/AWS_Solutions_Architect_Associate.pdf)
+- [Cloud_Computing_Overview.pdf](01_Cloud/Cloud_Computing_Overview.pdf)
+- [Microsoft/AZ-500_ Secure identity and access.pdf](01_Cloud/Microsoft/AZ-500_%20Secure%20identity%20and%20access.pdf)
+- [Microsoft/Az 104 Notes.pdf](01_Cloud/Microsoft/Az%20104%20Notes.pdf)
+- [Microsoft/Az 900 50 Questions & Answers.pdf](01_Cloud/Microsoft/Az%20900%2050%20Questions%20%26%20Answers.pdf)
+- [Microsoft/Azure_AZ104_Admin_Exam_Guide.pdf](01_Cloud/Microsoft/Azure_AZ104_Admin_Exam_Guide.pdf)
+- [Microsoft/Azure_AZ104_Guide.pdf](01_Cloud/Microsoft/Azure_AZ104_Guide.pdf)
+- [Microsoft/Azure_Arc_Quick_Guide.pdf](01_Cloud/Microsoft/Azure_Arc_Quick_Guide.pdf)
+- [Microsoft/Azure_Fundamentals_AZ900.pdf](01_Cloud/Microsoft/Azure_Fundamentals_AZ900.pdf)
+- [Microsoft/Azure_Interview_QA.pdf](01_Cloud/Microsoft/Azure_Interview_QA.pdf)
+- [Microsoft/Hybrid_Identity_Guide.pdf](01_Cloud/Microsoft/Hybrid_Identity_Guide.pdf)
+- [Microsoft/Intune_Implementation_Guide.pdf](01_Cloud/Microsoft/Intune_Implementation_Guide.pdf)
+- [Microsoft/Microsoft365_Exchange_Online_Admin.pdf](01_Cloud/Microsoft/Microsoft365_Exchange_Online_Admin.pdf)
+- [The_Way_To_Cloud.pdf](01_Cloud/The_Way_To_Cloud.pdf)
+
+### Networking (25 files)
+
+- [Cisco/CCNA 200-301.pdf](02_Networking/Cisco/CCNA%20200-301.pdf)
+- [Cisco/CCNA_200_120_Handwritten_Notes.pdf](02_Networking/Cisco/CCNA_200_120_Handwritten_Notes.pdf)
+- [Cisco/CCNA_Arabic_Part1.pdf](02_Networking/Cisco/CCNA_Arabic_Part1.pdf)
+- [Cisco/CCNA_Arabic_Part2.pdf](02_Networking/Cisco/CCNA_Arabic_Part2.pdf)
+- [Cisco/CCNA_Curriculum_شرح_منهج_سيسكو.pdf](02_Networking/Cisco/CCNA_Curriculum_%D8%B4%D8%B1%D8%AD_%D9%85%D9%86%D9%87%D8%AC_%D8%B3%D9%8A%D8%B3%D9%83%D9%88.pdf)
+- [Cisco/CCNA_Interview_Questions.pdf](02_Networking/Cisco/CCNA_Interview_Questions.pdf)
+- [Cisco/CCNA_RS_200_120_Elzanouny.pdf](02_Networking/Cisco/CCNA_RS_200_120_Elzanouny.pdf)
+- [Cisco/CCNA_RS_200_125_Arabic.pdf](02_Networking/Cisco/CCNA_RS_200_125_Arabic.pdf)
+- [Cisco/CCNA_Summary_Colorized_ملخص_CCNA_ملون.pdf](02_Networking/Cisco/CCNA_Summary_Colorized_%D9%85%D9%84%D8%AE%D8%B5_CCNA_%D9%85%D9%84%D9%88%D9%86.pdf)
+- [Cisco/Cisco ISE.pdf](02_Networking/Cisco/Cisco%20ISE.pdf)
+- [Cisco/Cisco_ISE_Guide_شرح_Cisco_ISE.pdf](02_Networking/Cisco/Cisco_ISE_Guide_%D8%B4%D8%B1%D8%AD_Cisco_ISE.pdf)
+- [Cisco/MPLS_Part1.pdf](02_Networking/Cisco/MPLS_Part1.pdf)
+- [Cisco/MPLS_Technology_تقنية_MPLS.pdf](02_Networking/Cisco/MPLS_Technology_%D8%AA%D9%82%D9%86%D9%8A%D8%A9_MPLS.pdf)
+- [Cisco/Routing_Protocols_Papers.pdf](02_Networking/Cisco/Routing_Protocols_Papers.pdf)
+- [Cisco/Switching_Papers.pdf](02_Networking/Cisco/Switching_Papers.pdf)
+- [Cisco/WAN_Technology.pdf](02_Networking/Cisco/WAN_Technology.pdf)
+- [Fundamentals/ACTSP_منهج_شهادة_خبير_الدعم_الفني.pdf](02_Networking/Fundamentals/ACTSP_%D9%85%D9%86%D9%87%D8%AC_%D8%B4%D9%87%D8%A7%D8%AF%D8%A9_%D8%AE%D8%A8%D9%8A%D8%B1_%D8%A7%D9%84%D8%AF%D8%B9%D9%85_%D8%A7%D9%84%D9%81%D9%86%D9%8A.pdf)
+- [Fundamentals/CNE_منهج_مهندس_الشبكات_المعتمد.pdf](02_Networking/Fundamentals/CNE_%D9%85%D9%86%D9%87%D8%AC_%D9%85%D9%87%D9%86%D8%AF%D8%B3_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF.pdf)
+- [Fundamentals/CTSE_منهج_مهندس_صيانة_اجهزة_الكمبيوتر_المعتمد.pdf](02_Networking/Fundamentals/CTSE_%D9%85%D9%86%D9%87%D8%AC_%D9%85%D9%87%D9%86%D8%AF%D8%B3_%D8%B5%D9%8A%D8%A7%D9%86%D8%A9_%D8%A7%D8%AC%D9%87%D8%B2%D8%A9_%D8%A7%D9%84%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF.pdf)
+- [Fundamentals/Network_Fundamentals.pdf](02_Networking/Fundamentals/Network_Fundamentals.pdf)
+- [Fundamentals/Network_Project_Proposal_مقترح_مشروع_انشاء_الشبكة_الداخلية.pdf](02_Networking/Fundamentals/Network_Project_Proposal_%D9%85%D9%82%D8%AA%D8%B1%D8%AD_%D9%85%D8%B4%D8%B1%D9%88%D8%B9_%D8%A7%D9%86%D8%B4%D8%A7%D8%A1_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9.pdf)
+- [Fundamentals/Networking_Fundamentals_Vol1_البداية_والنهاية_في_صنعة_الشبكات.pdf](02_Networking/Fundamentals/Networking_Fundamentals_Vol1_%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA.pdf)
+- [Fundamentals/Networking_Fundamentals_Vol2_البداية_والنهاية_في_صنعة_الشبكات.pdf](02_Networking/Fundamentals/Networking_Fundamentals_Vol2_%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA.pdf)
+- [Fundamentals/Networking_Fundamentals_Vol3_البداية_والنهاية_في_صنعة_الشبكات.pdf](02_Networking/Fundamentals/Networking_Fundamentals_Vol3_%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9_%D9%81%D9%8A_%D8%B5%D9%86%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA.pdf)
+- [Fundamentals/Wired_Wireless_Networks_الشبكات_السلكية_واللاسلكية.pdf](02_Networking/Fundamentals/Wired_Wireless_Networks_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA_%D8%A7%D9%84%D8%B3%D9%84%D9%83%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%84%D8%A7%D8%B3%D9%84%D9%83%D9%8A%D8%A9.pdf)
+
+### Systems (37 files)
+
+- [Datacenter_Fundamentals.pdf](03_Systems/Datacenter_Fundamentals.pdf)
+- [Laptop_Selection_Guide_الدليل_الشامل_لاختيار_اللاب_توب.pdf](03_Systems/Laptop_Selection_Guide_%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84_%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84_%D9%84%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1_%D8%A7%D9%84%D9%84%D8%A7%D8%A8_%D8%AA%D9%88%D8%A8.pdf)
+- [Linux/Linux I & II.pdf](03_Systems/Linux/Linux%20I%20%26%20II.pdf)
+- [Linux/Linux_Admin_Guide.pdf](03_Systems/Linux/Linux_Admin_Guide.pdf)
+- [Linux/Linux_Admin_Guide_Vol2.pdf](03_Systems/Linux/Linux_Admin_Guide_Vol2.pdf)
+- [Linux/Linux_Networking_Commands.pdf](03_Systems/Linux/Linux_Networking_Commands.pdf)
+- [Linux/Shell_Scripting_Guide.pdf](03_Systems/Linux/Shell_Scripting_Guide.pdf)
+- [Linux/Ubuntu_Simply_أبونتو_ببساطة.pdf](03_Systems/Linux/Ubuntu_Simply_%D8%A3%D8%A8%D9%88%D9%86%D8%AA%D9%88_%D8%A8%D8%A8%D8%B3%D8%A7%D8%B7%D8%A9.pdf)
+- [Linux/become-a-linux-hero.pdf](03_Systems/Linux/become-a-linux-hero.pdf)
+- [Microsoft/AD_Practical_Guide_تطبيقات_Active_Directory.pdf](03_Systems/Microsoft/AD_Practical_Guide_%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA_Active_Directory.pdf)
+- [Microsoft/Active Directory.pdf](03_Systems/Microsoft/Active%20Directory.pdf)
+- [Microsoft/Active_Directory_Basics_تلخيص_Active_Directory_Basics.pdf](03_Systems/Microsoft/Active_Directory_Basics_%D8%AA%D9%84%D8%AE%D9%8A%D8%B5_Active_Directory_Basics.pdf)
+- [Microsoft/Domain_Password_Change_تغيير_باسورد_الدومين_على_الأجهزة.pdf](03_Systems/Microsoft/Domain_Password_Change_%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1_%D8%A8%D8%A7%D8%B3%D9%88%D8%B1%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%85%D9%8A%D9%86_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9.pdf)
+- [Microsoft/Exchange_2013_Admin_Part1.pdf](03_Systems/Microsoft/Exchange_2013_Admin_Part1.pdf)
+- [Microsoft/Exchange_2013_Admin_Part2.pdf](03_Systems/Microsoft/Exchange_2013_Admin_Part2.pdf)
+- [Microsoft/Exchange_Fundamentals_Vol5_البداية_والنهاية.pdf](03_Systems/Microsoft/Exchange_Fundamentals_Vol5_%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9.pdf)
+- [Microsoft/MCITP_Active_Directory_Vol3.pdf](03_Systems/Microsoft/MCITP_Active_Directory_Vol3.pdf)
+- [Microsoft/MCITP_Infra_Application_Vol2.pdf](03_Systems/Microsoft/MCITP_Infra_Application_Vol2.pdf)
+- [Microsoft/MCITP_Win7_Server_Vol1.pdf](03_Systems/Microsoft/MCITP_Win7_Server_Vol1.pdf)
+- [Microsoft/MCSA_Interview_Questions.pdf](03_Systems/Microsoft/MCSA_Interview_Questions.pdf)
+- [Microsoft/MCSA_Interview_Questions_P1.pdf](03_Systems/Microsoft/MCSA_Interview_Questions_P1.pdf)
+- [Microsoft/MCSA_Study_Guide.pdf](03_Systems/Microsoft/MCSA_Study_Guide.pdf)
+- [Microsoft/MCSE_Arabic_Guide.pdf](03_Systems/Microsoft/MCSE_Arabic_Guide.pdf)
+- [Microsoft/MCSE_Networking_Course_دورة_التشبيك.pdf](03_Systems/Microsoft/MCSE_Networking_Course_%D8%AF%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AA%D8%B4%D8%A8%D9%8A%D9%83.pdf)
+- [Microsoft/PC_Problems_Solutions_30_مشكلة_وحل_خطوة_بخطوة.pdf](03_Systems/Microsoft/PC_Problems_Solutions_30_%D9%85%D8%B4%D9%83%D9%84%D8%A9_%D9%88%D8%AD%D9%84_%D8%AE%D8%B7%D9%88%D8%A9_%D8%A8%D8%AE%D8%B7%D9%88%D8%A9.pdf)
+- [Microsoft/PowerShell_Basics_شرح_PowerShell.pdf](03_Systems/Microsoft/PowerShell_Basics_%D8%B4%D8%B1%D8%AD_PowerShell.pdf)
+- [Microsoft/PowerShell_Scripts_Collection.pdf](03_Systems/Microsoft/PowerShell_Scripts_Collection.pdf)
+- [Microsoft/Tech_Support_Guide_دليل_الدعم_الفني.pdf](03_Systems/Microsoft/Tech_Support_Guide_%D8%AF%D9%84%D9%8A%D9%84_%D8%A7%D9%84%D8%AF%D8%B9%D9%85_%D8%A7%D9%84%D9%81%D9%86%D9%8A.pdf)
+- [Microsoft/Windows10_Admin_Setup_إدارة_وإعداد_وتثبيت_ويندوز_10.pdf](03_Systems/Microsoft/Windows10_Admin_Setup_%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9_%D9%88%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF_%D9%88%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA_%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2_10.pdf)
+- [Microsoft/Windows_PowerShell_Tutorial_for_Beginners.pdf](03_Systems/Microsoft/Windows_PowerShell_Tutorial_for_Beginners.pdf)
+- [Microsoft/Windows_Server_2008_Diving_غواص_في_بحر_2008.pdf](03_Systems/Microsoft/Windows_Server_2008_Diving_%D8%BA%D9%88%D8%A7%D8%B5_%D9%81%D9%8A_%D8%A8%D8%AD%D8%B1_2008.pdf)
+- [Microsoft/Windows_Server_2022_QA.pdf](03_Systems/Microsoft/Windows_Server_2022_QA.pdf)
+- [Microsoft/Windows_Vital_Commands_70.pdf](03_Systems/Microsoft/Windows_Vital_Commands_70.pdf)
+- [Odoo_System_Introduction_مقدمة_في_نظام_أودو.pdf](03_Systems/Odoo_System_Introduction_%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D9%81%D9%8A_%D9%86%D8%B8%D8%A7%D9%85_%D8%A3%D9%88%D8%AF%D9%88.pdf)
+- [Storage_Explanation_شرح_Storage.pdf](03_Systems/Storage_Explanation_%D8%B4%D8%B1%D8%AD_Storage.pdf)
+- [VMware/VMware_vSphere5_Admin_Guide.pdf](03_Systems/VMware/VMware_vSphere5_Admin_Guide.pdf)
+- [VMware/VMware_vSphere_Guide.pdf](03_Systems/VMware/VMware_vSphere_Guide.pdf)
+
+### DevOps Automation (8 files)
+
+- [Ansible_Guide_دليل_أنسبل.pdf](04_DevOps_Automation/Ansible_Guide_%D8%AF%D9%84%D9%8A%D9%84_%D8%A3%D9%86%D8%B3%D8%A8%D9%84.pdf)
+- [Docker_Guide_شرح_Docker.pdf](04_DevOps_Automation/Docker_Guide_%D8%B4%D8%B1%D8%AD_Docker.pdf)
+- [Docker_Reference_Guide.pdf](04_DevOps_Automation/Docker_Reference_Guide.pdf)
+- [Git_GitHub_Guide_بالعربي.pdf](04_DevOps_Automation/Git_GitHub_Guide_%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A.pdf)
+- [Jenkins_Guide_بالعربي.pdf](04_DevOps_Automation/Jenkins_Guide_%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A.pdf)
+- [Kubernetes_Guide_Vol1_شرح_Kubernetes.pdf](04_DevOps_Automation/Kubernetes_Guide_Vol1_%D8%B4%D8%B1%D8%AD_Kubernetes.pdf)
+- [Kubernetes_Guide_Vol2_شرح_Kubernetes.pdf](04_DevOps_Automation/Kubernetes_Guide_Vol2_%D8%B4%D8%B1%D8%AD_Kubernetes.pdf)
+- [Terraform_Guide_بالعربي.pdf](04_DevOps_Automation/Terraform_Guide_%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A.pdf)
+
+### Governance Management (24 files)
+
+- [ITIL/ITIL4_Essentials_Guide.pdf](05_Governance_Management/ITIL/ITIL4_Essentials_Guide.pdf)
+- [ITIL/ITIL4_Foundation_Exam_Practice_Questions.pdf](05_Governance_Management/ITIL/ITIL4_Foundation_Exam_Practice_Questions.pdf)
+- [ITIL/ITIL4_Foundation_Guide.pdf](05_Governance_Management/ITIL/ITIL4_Foundation_Guide.pdf)
+- [ITIL/ITIL_Exam_Booking_حجز_اختبار_ITIL.pdf](05_Governance_Management/ITIL/ITIL_Exam_Booking_%D8%AD%D8%AC%D8%B2_%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1_ITIL.pdf)
+- [ITIL/ITIL_Foundation_2011_Arabic.pdf](05_Governance_Management/ITIL/ITIL_Foundation_2011_Arabic.pdf)
+- [ITIL/ITIL_Foundation_Certified_7Days.pdf](05_Governance_Management/ITIL/ITIL_Foundation_Certified_7Days.pdf)
+- [ITIL/ITIL_Online_Exam_Booking_Guide.pdf](05_Governance_Management/ITIL/ITIL_Online_Exam_Booking_Guide.pdf)
+- [Project_Management/Agile_PM_Guide_دليل_إدارة_المشاريع_الرشيقة.pdf](05_Governance_Management/Project_Management/Agile_PM_Guide_%D8%AF%D9%84%D9%8A%D9%84_%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9_%D8%A7%D9%84%D8%B1%D8%B4%D9%8A%D9%82%D8%A9.pdf)
+- [Project_Management/Agile_Terminology_Guide_مصطلحات_الأجايل.pdf](05_Governance_Management/Project_Management/Agile_Terminology_Guide_%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D8%AC%D8%A7%D9%8A%D9%84.pdf)
+- [Project_Management/Digital_PM_Guide_إدارة_المشاريع_الرقمية.pdf](05_Governance_Management/Project_Management/Digital_PM_Guide_%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9.pdf)
+- [Project_Management/PMP_100_Scenarios_١٠٠_سناريو_عن_اختبار_PMP.pdf](05_Governance_Management/Project_Management/PMP_100_Scenarios_%D9%A1%D9%A0%D9%A0_%D8%B3%D9%86%D8%A7%D8%B1%D9%8A%D9%88_%D8%B9%D9%86_%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1_PMP.pdf)
+- [Project_Management/PMP_Arabic_Summary_Vol1_ملخص_PMP.pdf](05_Governance_Management/Project_Management/PMP_Arabic_Summary_Vol1_%D9%85%D9%84%D8%AE%D8%B5_PMP.pdf)
+- [Project_Management/PMP_Arabic_Summary_Vol2_ملخص_PMP.pdf](05_Governance_Management/Project_Management/PMP_Arabic_Summary_Vol2_%D9%85%D9%84%D8%AE%D8%B5_PMP.pdf)
+- [Project_Management/PMP_Arabic_Summary_Vol3_ملخص_PMP.pdf](05_Governance_Management/Project_Management/PMP_Arabic_Summary_Vol3_%D9%85%D9%84%D8%AE%D8%B5_PMP.pdf)
+- [Project_Management/PMP_Arabic_Summary_Vol4_ملخص_PMP.pdf](05_Governance_Management/Project_Management/PMP_Arabic_Summary_Vol4_%D9%85%D9%84%D8%AE%D8%B5_PMP.pdf)
+- [Project_Management/PMP_Exam_Scenarios_أهم_سيناريوهات_PMP.pdf](05_Governance_Management/Project_Management/PMP_Exam_Scenarios_%D8%A3%D9%87%D9%85_%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA_PMP.pdf)
+- [Project_Management/PMP_Exam_Summary_خلاصة_اختبار_إدارة_المشاريع.pdf](05_Governance_Management/Project_Management/PMP_Exam_Summary_%D8%AE%D9%84%D8%A7%D8%B5%D8%A9_%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1_%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9.pdf)
+- [Project_Management/PMP_Night_Before_Review_مراجعة_ليلة_اختبار_PMP.pdf](05_Governance_Management/Project_Management/PMP_Night_Before_Review_%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9_%D9%84%D9%8A%D9%84%D8%A9_%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1_PMP.pdf)
+- [Project_Management/PMP_Real_Project_Case_حالة_تطبيقية_لمشروع_حقيقي.pdf](05_Governance_Management/Project_Management/PMP_Real_Project_Case_%D8%AD%D8%A7%D9%84%D8%A9_%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A%D8%A9_%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9_%D8%AD%D9%82%D9%8A%D9%82%D9%8A.pdf)
+- [Project_Management/PMP_Study_Guide_Vol4.pdf](05_Governance_Management/Project_Management/PMP_Study_Guide_Vol4.pdf)
+- [Project_Management/PMP_Summary_Guide.pdf](05_Governance_Management/Project_Management/PMP_Summary_Guide.pdf)
+- [Project_Management/PMP_Summary_ملخص_PMP.pdf](05_Governance_Management/Project_Management/PMP_Summary_%D9%85%D9%84%D8%AE%D8%B5_PMP.pdf)
+- [Project_Management/PM_Book_كتاب_إدارة_المشاريع.pdf](05_Governance_Management/Project_Management/PM_Book_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9.pdf)
+- [Project_Management/PM_Interview_Questions_أسئلة_مدير_المشروع.pdf](05_Governance_Management/Project_Management/PM_Interview_Questions_%D8%A3%D8%B3%D8%A6%D9%84%D8%A9_%D9%85%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9.pdf)
+
+### Career Development (7 files)
+
+- [Interviews_SoftSkills/CEO_Interview_100_Questions_100_سؤال_للرئيس_التنفيذي.pdf](06_Career_Development/Interviews_SoftSkills/CEO_Interview_100_Questions_100_%D8%B3%D8%A4%D8%A7%D9%84_%D9%84%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A.pdf)
+- [Interviews_SoftSkills/Email_Writing_Phrases_عبارات_شائعة_في_كتابة_الإيميل.pdf](06_Career_Development/Interviews_SoftSkills/Email_Writing_Phrases_%D8%B9%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA_%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9_%D9%81%D9%8A_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%A5%D9%8A%D9%85%D9%8A%D9%84.pdf)
+- [Interviews_SoftSkills/Professional_Certificates_Guide_أفضل_دليل_للشهادات_المهنية.pdf](06_Career_Development/Interviews_SoftSkills/Professional_Certificates_Guide_%D8%A3%D9%81%D8%B6%D9%84_%D8%AF%D9%84%D9%8A%D9%84_%D9%84%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9.pdf)
+- [Interviews_SoftSkills/Professional_Email_Writing_Guide.pdf](06_Career_Development/Interviews_SoftSkills/Professional_Email_Writing_Guide.pdf)
+- [Interviews_SoftSkills/Resume_Design_Sites_أفضل_مواقع_تصميم_السيرة_الذاتية.pdf](06_Career_Development/Interviews_SoftSkills/Resume_Design_Sites_%D8%A3%D9%81%D8%B6%D9%84_%D9%85%D9%88%D8%A7%D9%82%D8%B9_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9.pdf)
+- [Interviews_SoftSkills/Technical_Interview_Questions.pdf](06_Career_Development/Interviews_SoftSkills/Technical_Interview_Questions.pdf)
+- [Interviews_SoftSkills/Technical_Support_Interview_Questions.pdf](06_Career_Development/Interviews_SoftSkills/Technical_Support_Interview_Questions.pdf)
+
+### CyberSecurity Audit (29 files)
+
+- [Antivirus_Security_Profile_Guide.pdf](07_CyberSecurity_Audit/Antivirus_Security_Profile_Guide.pdf)
+- [CCTV_Guide_كتاب_شرح_كاميرات_المراقبة.pdf](07_CyberSecurity_Audit/CCTV_Guide_%D9%83%D8%AA%D8%A7%D8%A8_%D8%B4%D8%B1%D8%AD_%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9.pdf)
+- [Cybercrime_InfoSec_Book_كتاب_القرصنة_وأمن_المعلومات.pdf](07_CyberSecurity_Audit/Cybercrime_InfoSec_Book_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D9%82%D8%B1%D8%B5%D9%86%D8%A9_%D9%88%D8%A3%D9%85%D9%86_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA.pdf)
+- [EC_Council/CEH_Module_01.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_01.pdf)
+- [EC_Council/CEH_Module_02.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_02.pdf)
+- [EC_Council/CEH_Module_03.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_03.pdf)
+- [EC_Council/CEH_Module_04.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_04.pdf)
+- [EC_Council/CEH_Module_05.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_05.pdf)
+- [EC_Council/CEH_Module_06.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_06.pdf)
+- [EC_Council/CEH_Module_07.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_07.pdf)
+- [EC_Council/CEH_Module_08.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_08.pdf)
+- [EC_Council/CEH_Module_09.pdf](07_CyberSecurity_Audit/EC_Council/CEH_Module_09.pdf)
+- [Fortinet/FortiGate 7.6.pdf](07_CyberSecurity_Audit/Fortinet/FortiGate%207.6.pdf)
+- [Fortinet/FortiGate_Complete_Guide.pdf](07_CyberSecurity_Audit/Fortinet/FortiGate_Complete_Guide.pdf)
+- [Fortinet/VPN_Site_To_Site_FortiGate.pdf](07_CyberSecurity_Audit/Fortinet/VPN_Site_To_Site_FortiGate.pdf)
+- [ISO/ISO27001_Implementation_Guide_ما_تحتاج_معرفته_قبل_تنفيذ_ISO27001.pdf](07_CyberSecurity_Audit/ISO/ISO27001_Implementation_Guide_%D9%85%D8%A7_%D8%AA%D8%AD%D8%AA%D8%A7%D8%AC_%D9%85%D8%B9%D8%B1%D9%81%D8%AA%D9%87_%D9%82%D8%A8%D9%84_%D8%AA%D9%86%D9%81%D9%8A%D8%B0_ISO27001.pdf)
+- [ISO/ISO27001_LA_Summary_ملخص_ISO27001_LA.pdf](07_CyberSecurity_Audit/ISO/ISO27001_LA_Summary_%D9%85%D9%84%D8%AE%D8%B5_ISO27001_LA.pdf)
+- [ISO/ISO27001_Reference_Guide.pdf](07_CyberSecurity_Audit/ISO/ISO27001_Reference_Guide.pdf)
+- [InfoSec_Book_كتاب_أمن_المعلومات.pdf](07_CyberSecurity_Audit/InfoSec_Book_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D9%85%D9%86_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA.pdf)
+- [InfoSec_Simplified_كتاب_أمن_المعلومات_بلغة_ميسرة.pdf](07_CyberSecurity_Audit/InfoSec_Simplified_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D9%85%D9%86_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA_%D8%A8%D9%84%D8%BA%D8%A9_%D9%85%D9%8A%D8%B3%D8%B1%D8%A9.pdf)
+- [Master_CCTV_6Hours_احترف_كاميرات_المراقبة_في_6_ساعات.pdf](07_CyberSecurity_Audit/Master_CCTV_6Hours_%D8%A7%D8%AD%D8%AA%D8%B1%D9%81_%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9_%D9%81%D9%8A_6_%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA.pdf)
+- [Microsoft/TMG_2010_Guide.pdf](07_CyberSecurity_Audit/Microsoft/TMG_2010_Guide.pdf)
+- [Microsoft/TMG_Fundamentals_Vol4_البداية_والنهاية.pdf](07_CyberSecurity_Audit/Microsoft/TMG_Fundamentals_Vol4_%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9.pdf)
+- [PFsense_Installation_Guide_دليل_تنصيب_PFsense.pdf](07_CyberSecurity_Audit/PFsense_Installation_Guide_%D8%AF%D9%84%D9%8A%D9%84_%D8%AA%D9%86%D8%B5%D9%8A%D8%A8_PFsense.pdf)
+- [Palo_Alto/Palo_Alto_Interview_Questions.pdf](07_CyberSecurity_Audit/Palo_Alto/Palo_Alto_Interview_Questions.pdf)
+- [Reverse_Engineering_Series_سلسلة_دروس_الهندسة_العكسية.pdf](07_CyberSecurity_Audit/Reverse_Engineering_Series_%D8%B3%D9%84%D8%B3%D9%84%D8%A9_%D8%AF%D8%B1%D9%88%D8%B3_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D9%83%D8%B3%D9%8A%D8%A9.pdf)
+- [SOC_Operations_Book_Vol1_كتاب_مركز_عمليات_الأمن.pdf](07_CyberSecurity_Audit/SOC_Operations_Book_Vol1_%D9%83%D8%AA%D8%A7%D8%A8_%D9%85%D8%B1%D9%83%D8%B2_%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D9%85%D9%86.pdf)
+- [SOC_Operations_Center_Guide.pdf](07_CyberSecurity_Audit/SOC_Operations_Center_Guide.pdf)
+- [Wireless_Security_Vulnerabilities_الثغرات_الأمنية.pdf](07_CyberSecurity_Audit/Wireless_Security_Vulnerabilities_%D8%A7%D9%84%D8%AB%D8%BA%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9.pdf)
+
+### Artificial Intelligence (10 files)
+
+- [100 برومبت احترافي لـ Claude .docx](08_Artificial_Intelligence/100%20%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%20%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%20%D9%84%D9%80%20Claude%20.docx)
+- [15000-chatgpt-prompts-crafti-pro-tareas_compress.pdf](08_Artificial_Intelligence/15000-chatgpt-prompts-crafti-pro-tareas_compress.pdf)
+- [AI_Tools_25_عدد_25_أداة_بالذكاء_الاصطناعي.pdf](08_Artificial_Intelligence/AI_Tools_25_%D8%B9%D8%AF%D8%AF_25_%D8%A3%D8%AF%D8%A7%D8%A9_%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A.pdf)
+- [Digital_AI_Tools_أدوات_الذكاء_الاصطناعي_الرقمي.pdf](08_Artificial_Intelligence/Digital_AI_Tools_%D8%A3%D8%AF%D9%88%D8%A7%D8%AA_%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A.pdf)
+- [Top_100_AI_Tools_أبرز_١٠٠_أداة_للذكاء_الاصطناعي.pdf](08_Artificial_Intelligence/Top_100_AI_Tools_%D8%A3%D8%A8%D8%B1%D8%B2_%D9%A1%D9%A0%D9%A0_%D8%A3%D8%AF%D8%A7%D8%A9_%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A.pdf)
+- [guide_notebooklm_50prompts (1).docx](08_Artificial_Intelligence/guide_notebooklm_50prompts%20%281%29.docx)
+- [اوامر شات جي بي تي  للبحوث الاكاديمية د-علاء طعيمة.pdf](08_Artificial_Intelligence/%D8%A7%D9%88%D8%A7%D9%85%D8%B1%20%D8%B4%D8%A7%D8%AA%20%D8%AC%D9%8A%20%D8%A8%D9%8A%20%D8%AA%D9%8A%20%20%D9%84%D9%84%D8%A8%D8%AD%D9%88%D8%AB%20%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%AF-%D8%B9%D9%84%D8%A7%D8%A1%20%D8%B7%D8%B9%D9%8A%D9%85%D8%A9.pdf)
+- [برومبتات_الهوية_البصرية_50.docx](08_Artificial_Intelligence/%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%D8%A7%D8%AA_%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9_50.docx)
+- [دليل_50_برومبت_إنفوجرافيك_تعليمي_1 (1).docx](08_Artificial_Intelligence/%D8%AF%D9%84%D9%8A%D9%84_50_%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA_%D8%A5%D9%86%D9%81%D9%88%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A_1%20%281%29.docx)
+- [دليل_برومبتات_عيد_الأضحى.docx](08_Artificial_Intelligence/%D8%AF%D9%84%D9%8A%D9%84_%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%D8%A7%D8%AA_%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D8%B6%D8%AD%D9%89.docx)
+
+### Data Analytics (5 files)
+
+- [Microsoft/Excel_Basic_Functions_الدالات_الأساسية_في_الاكسل.pdf](09_Data_Analytics/Microsoft/Excel_Basic_Functions_%D8%A7%D9%84%D8%AF%D8%A7%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A7%D9%83%D8%B3%D9%84.pdf)
+- [Microsoft/Excel_Shortcuts_Reference.pdf](09_Data_Analytics/Microsoft/Excel_Shortcuts_Reference.pdf)
+- [Microsoft/Power_BI_Complete_Guide_دليلك_لتعلم_Power_BI.pdf](09_Data_Analytics/Microsoft/Power_BI_Complete_Guide_%D8%AF%D9%84%D9%8A%D9%84%D9%83_%D9%84%D8%AA%D8%B9%D9%84%D9%85_Power_BI.pdf)
+- [SQL_Complete_Guide_دليلك_لتعلم_SQL.pdf](09_Data_Analytics/SQL_Complete_Guide_%D8%AF%D9%84%D9%8A%D9%84%D9%83_%D9%84%D8%AA%D8%B9%D9%84%D9%85_SQL.pdf)
+- [SQL_Summary_ملخص_SQL.pdf](09_Data_Analytics/SQL_Summary_%D9%85%D9%84%D8%AE%D8%B5_SQL.pdf)
+
+---
+
+## 🛡️ Safety
+
+This is a document library; it contains no scripts and nothing to run. Download files only from this repository page, and open them with an up-to-date reader.
+
+---
+
+## 📜 Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for the history of this library.
+
+---
+
+## 🤝 Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Suggestions for books to add are welcome as issues.
 
 ---
 
 ## 👤 Author
 
-**Mohammad Abdelkader Omar**  
-GitHub: [@mabdulkadr](https://github.com/mabdulkadr)  
-Website: [momar.tech](https://momar.tech)  
+**Mohammad Abdelkader Omar**
+
+GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
+
+Website: [momar.tech](https://momar.tech)
+
+Tool page: [Books and References on momar.tech](https://www.momar.tech/p/books-and-references-tool.html)
 
 ---
 
-## 📜 License
+## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-## ⚠ Disclaimer
+## ⚠️ Disclaimer
 
-This skill and every script it generates are provided as-is with no warranty
-of any kind. Test generated tools in a staging environment before deploying to
-production. The authors assume no liability for any damage or data loss
-resulting from their use.
+The books and documents in this library belong to their respective authors and publishers and are shared here for personal study. If you own the rights to a file and want it removed, open an issue and it will be taken down.
 
 ---
 
 <div align="center">
 
-⭐ **If this library helps you, star the repo — it helps others find it.**
+**⭐ If this library saves you time, star the repo — it helps others find it.**
 
-[Report an Issue](../../issues) · [momar.tech](https://momar.tech)
+[Report an Issue](https://github.com/mabdulkadr/Books/issues) · [momar.tech](https://momar.tech)
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/mabdulkadrx)
-
-Built with [**PowerShell Enterprise Admin**](https://github.com/mabdulkadr/powershell-enterprise-admin)
 
 </div>
