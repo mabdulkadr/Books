@@ -313,7 +313,7 @@ The books and documents in this library belong to their respective authors and p
 
 <div align="center">
 
-⭐ ⭐ If this library saves you time, star the repo — it helps others find it.**
+⭐ **If this library saves you time, star the repo — it helps others find it.**
 
 [Report an Issue](https://github.com/mabdulkadr/Books/issues) · [momar.tech](https://momar.tech)
 
